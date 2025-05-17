@@ -15,8 +15,6 @@ release
 *.local
 
 # Editor directories and files
-.vscode/.debug.env
-.vscode/settings.json
 .idea
 .DS_Store
 *.suo
@@ -34,4 +32,4 @@ yarn.lock
 /playwright/.cache/
 
 # Env variables
-.env
+config.bat
